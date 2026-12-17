@@ -24,14 +24,9 @@
 - `AMBIENT`, `SONG`, `VOICE`, `MIX`: the music and your voice message, and their volumes.
 - The birthday letter is in `index.html`, inside `<article class="letter">`.
 
-## Link preview (WhatsApp)
-In `index.html` near the top, replace `YOUR-USERNAME` and `YOUR-REPO` in the `og:image` line with your real GitHub Pages address, and save a 1200 x 630 picture as `images/preview.jpg`. WhatsApp keeps old previews for a while, so set this up before you first send the link.
-
-## Videos from friends
-- Save each clip in a folder called `videos/` (next to `index.html`) and add the person to `MESSAGES` in `script.js`, with their name, an optional `text`, and `video: "filename.mp4"`. The video and the message share one card.
-- Keep each clip under about 20 MB (720p is plenty) so it loads on a phone and uploads to GitHub easily.
-- Each video also needs a preview picture with the same name and a `.jpg` ending (for example `ann.mp4` and `ann.jpg`) in the `videos/` folder. It is what shows on the card before anyone presses play.
-- While a video plays, the music fades almost to silence so you can hear them, and it comes back when the video stops.
+## Link preview (WhatsApp) and the countdown card
+- The link preview is already set up for `https://johnjr-dot.github.io/penny-21-surprise-x7k/`. It uses the picture `images/preview.jpg`, so that file must be uploaded too. WhatsApp keeps an old preview for a while, so send the link to yourself first to check it.
+- The countdown card shows a picture if you save one as `images/stitch.png` (a PNG with a see-through background works best). If the file is not there, the card simply shows no picture.
 
 ## Put it online with GitHub Pages
 1. Sign in at github.com and create a new repository. Choose a name that is hard to guess (for example `penny-21-k7q2`), set it to Public, and do not tick "Add a README".

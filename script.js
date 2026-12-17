@@ -183,6 +183,10 @@ const MESSAGES = [
 
   { name: "Anne", video: "WhatsApp_Video_2026-12-17_at_03_17_26.mp4" },
   { name: "Redempta", video: "WhatsApp_Video_2026-12-17_at_03_17_24.mp4" },
+  { 
+    name: "Sarah", 
+    text: "Happy birthday Estelle you're such a goood soul, and i'm genuinley grateful to have you as a coursemate. May God bless your new age with happiness, favour, growth and endless beautifuk moments. Never stop being the wonderful person you are. Enjoy your day!" 
+  }
 ];
 
 // The scratch-off card at the end. Choose what is hidden underneath.

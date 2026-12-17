@@ -6,14 +6,17 @@
   <title>Happy 21st, Penny</title>
   <meta name="theme-color" content="#3d2459">
   <meta name="description" content="A little scrapbook, made for Penny's 21st birthday.">
-  <!-- LINK PREVIEW (what shows when you send the link on WhatsApp).
-       Replace the address below with your real site address once it is online, and save a 1200 x 630 picture as images/preview.jpg.
-       The picture only appears if the address is the full https://... one. -->
+  <!-- LINK PREVIEW: what shows when the link is sent on WhatsApp. The picture is images/preview.jpg. -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="A little something for Penny">
   <meta property="og:description" content="Happy 21st birthday. Open it when you have a quiet minute.">
-  <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/images/preview.jpg">
+  <meta property="og:url" content="https://johnjr-dot.github.io/penny-21-surprise-x7k/">
+  <meta property="og:image" content="https://johnjr-dot.github.io/penny-21-surprise-x7k/images/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Happy 21st, Penny: a little something, made just for you.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://johnjr-dot.github.io/penny-21-surprise-x7k/images/preview.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='%23ff8fb5' stroke='%231f1a3a' stroke-width='3'%3E%3Ccircle cx='32' cy='15' r='11'/%3E%3Ccircle cx='48.2' cy='26.8' r='11'/%3E%3Ccircle cx='42' cy='46.3' r='11'/%3E%3Ccircle cx='22' cy='46.3' r='11'/%3E%3Ccircle cx='15.8' cy='26.8' r='11'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='9' fill='%23ffd23f' stroke='%231f1a3a' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,6 +51,7 @@
   <!-- Countdown lock: shown until her birthday begins (see UNLOCK_AT in script.js) -->
   <div class="lock" id="lock">
     <div class="lock-card">
+      <img class="lock-pet" src="images/stitch.png" alt="" onerror="this.remove()">
       <svg class="bloom pin lk-a" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
       <svg class="bloom pin lk-b" viewBox="0 0 80 100" style="--petal:#cdb8ef;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
       <h1>Not yet, Penny</h1>
@@ -59,6 +63,9 @@
         <div class="count-box"><b id="cdS">0</b><span>seconds</span></div>
       </div>
       <p class="lock-date" id="lockDate"></p>
+      <svg class="bloom pin lk-c" viewBox="0 0 80 100" style="--petal:#ff5fa8;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+      <svg class="bloom pin lk-d" viewBox="0 0 80 100" style="--petal:#fffdf7;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+      <div class="lock-waves" aria-hidden="true"></div>
     </div>
   </div>
 
