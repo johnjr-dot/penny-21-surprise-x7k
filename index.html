@@ -4,117 +4,314 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Happy 21st, Penny</title>
-  <meta name="theme-color" content="#4a1d96">
+  <meta name="theme-color" content="#3d2459">
+  <meta name="description" content="A little scrapbook, made for Penny's 21st birthday.">
+  <!-- LINK PREVIEW (what shows when you send the link on WhatsApp).
+       Replace the address below with your real site address once it is online, and save a 1200 x 630 picture as images/preview.jpg.
+       The picture only appears if the address is the full https://... one. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A little something for Penny">
+  <meta property="og:description" content="Happy 21st birthday. Open it when you have a quiet minute.">
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/images/preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='%23ff8fb5' stroke='%231f1a3a' stroke-width='3'%3E%3Ccircle cx='32' cy='15' r='11'/%3E%3Ccircle cx='48.2' cy='26.8' r='11'/%3E%3Ccircle cx='42' cy='46.3' r='11'/%3E%3Ccircle cx='22' cy='46.3' r='11'/%3E%3Ccircle cx='15.8' cy='26.8' r='11'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='9' fill='%23ffd23f' stroke='%231f1a3a' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,0..100,0..1;1,9..144,400..800,0..100,0..1&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add("js");</script>
 </head>
-<body class="locked">
-  <div class="petals" id="petals" aria-hidden="true"></div>
-  <canvas id="confetti" aria-hidden="true"></canvas>
+<body class="is-locked">
+  <!-- hand-drawn doodles, reused around the page -->
+  <svg class="sprite" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+    <g id="g-heart"><path d="M31 50 C 12 37 3 27 6 16 C 9 5 23 4 30 16 C 38 3 53 6 54 17 C 55 27 48 36 29 51"/></g>
+    <g id="g-star"><path d="M30 5 L38 22 L56 24 L42 36 L46 54 L30 44 L14 53 L18 36 L4 23 L22 21 Z"/></g>
+    <g id="g-flower"><circle cx="35" cy="32" r="4.5"/><path d="M35 28 C 24 8 46 8 35 28"/><path d="M35 28 C 24 8 46 8 35 28" transform="rotate(72 35 32)"/><path d="M35 28 C 24 8 46 8 35 28" transform="rotate(144 35 32)"/><path d="M35 28 C 24 8 46 8 35 28" transform="rotate(216 35 32)"/><path d="M35 28 C 24 8 46 8 35 28" transform="rotate(288 35 32)"/><path d="M35 40 C 32 56 38 68 34 87"/><path d="M34 68 C 24 64 19 56 22 50 C 30 52 35 59 34 68"/></g>
+    <g id="g-arrow"><path d="M6 8 C 30 3 62 14 66 44"/><path d="M54 37 L66 47 L73 31"/></g>
+    <g id="g-notes"><path d="M20 44 L20 14 L46 8 L46 38"/><path d="M20 44 C 20 51 9 52 9 46 C 9 40 20 39 20 44"/><path d="M46 38 C 46 45 35 46 35 40 C 35 34 46 33 46 38"/></g>
+    <g id="g-sparkle"><path d="M30 5 C 31 20 34 26 53 30 C 34 34 31 40 30 55 C 29 40 26 34 7 30 C 26 26 29 20 30 5"/></g>
+    <g id="g-bloom">
+      <path d="M40 52 C 37 68 43 82 39 98" style="fill:none;stroke:#2f7d5a;stroke-width:3.2"/>
+      <path d="M39 80 C 27 78 20 68 22 60 C 33 62 39 70 39 80 Z" style="fill:var(--leaf,#8fcfae)"/>
+      <path d="M41 72 C 53 70 60 62 58 54 C 47 56 41 63 41 72 Z" style="fill:var(--leaf,#8fcfae)"/>
+      <g style="fill:var(--petal,#ff8fb5)">
+        <ellipse cx="40" cy="20" rx="10" ry="14"/>
+        <ellipse cx="40" cy="20" rx="10" ry="14" transform="rotate(60 40 36)"/>
+        <ellipse cx="40" cy="20" rx="10" ry="14" transform="rotate(120 40 36)"/>
+        <ellipse cx="40" cy="20" rx="10" ry="14" transform="rotate(180 40 36)"/>
+        <ellipse cx="40" cy="20" rx="10" ry="14" transform="rotate(240 40 36)"/>
+        <ellipse cx="40" cy="20" rx="10" ry="14" transform="rotate(300 40 36)"/>
+      </g>
+      <circle cx="40" cy="36" r="8" style="fill:var(--core,#ffd23f)"/>
+    </g>
+  </defs></svg>
 
-  <!-- 1. Envelope -->
-  <header class="hero" id="hero">
-    <button class="envelope" id="envelope" aria-label="Open your birthday card">
-      <span class="env-back"></span>
-      <span class="env-card"><b>21</b></span>
-      <span class="env-front"></span>
-      <span class="env-flap"></span>
-      <span class="env-to">For Estelle</span>
-    </button>
-    <p class="hero-hint" id="hint">Tap the envelope</p>
-    <div class="hero-title">
-      <h1>Happy 21st, Penny</h1>
-      <p>I made you a little corner of the internet. Take your time.</p>
-      <a class="down" href="#lane-section">Start the walk</a>
+  <!-- Countdown lock: shown until her birthday begins (see UNLOCK_AT in script.js) -->
+  <div class="lock" id="lock">
+    <div class="lock-card">
+      <svg class="bloom pin lk-a" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+      <svg class="bloom pin lk-b" viewBox="0 0 80 100" style="--petal:#cdb8ef;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
+      <h1>Not yet, Penny</h1>
+      <p>Your surprise opens when your birthday begins.</p>
+      <div class="count-row" aria-live="off">
+        <div class="count-box"><b id="cdD">0</b><span>days</span></div>
+        <div class="count-box"><b id="cdH">0</b><span>hours</span></div>
+        <div class="count-box"><b id="cdM">0</b><span>minutes</span></div>
+        <div class="count-box"><b id="cdS">0</b><span>seconds</span></div>
+      </div>
+      <p class="lock-date" id="lockDate"></p>
+    </div>
+  </div>
+
+  <!-- page ribbon: shows which page of the book she is on -->
+  <div class="ribbon" id="ribbon" aria-hidden="true"><b id="ribbonNum">1</b><span id="ribbonTotal">of 5</span></div>
+
+  <!-- music on/off, appears once the scrapbook is opened -->
+  <button class="mute" id="muteBtn" aria-label="Turn the music off" aria-pressed="false" hidden>
+    <svg viewBox="0 0 60 58" aria-hidden="true"><use href="#g-notes"/></svg>
+  </button>
+
+  <!-- Cover -->
+  <header class="cover">
+    <div class="cover-inner">
+      <div class="label drop" style="--n:0; --r:-2deg">
+        <button class="stamp drop" id="secretBtn" type="button" style="--n:2; --r:12deg" aria-label="A little secret">21</button>
+        <svg class="bloom pin cl-a" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+        <svg class="bloom pin cl-b" viewBox="0 0 80 100" style="--petal:#cdb8ef;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+        <h1>Happy 21st, Penny</h1>
+        <p>I made you a little scrapbook. Take your time.</p>
+        <a class="btn" href="#memories">Open the scrapbook</a>
+        <small class="sound-hint">Best with the sound on.</small>
+      </div>
+      <figure class="photo drop" style="--n:3; --r:4deg">
+        <span class="tape" style="--tape: rgba(244,140,170,.88); --tr:-4deg" aria-hidden="true"></span>
+        <img src="images/butterfly.jpg" alt="Penny with a small, knowing smile">
+        <figcaption>Hi, birthday girl.</figcaption>
+      </figure>
+      <svg class="doodle dd-1" viewBox="0 0 60 58" style="--w:54px" aria-hidden="true"><use href="#g-star"/></svg>
+      <svg class="doodle dd-2" viewBox="0 0 60 56" style="--w:58px" aria-hidden="true"><use href="#g-heart"/></svg>
     </div>
   </header>
 
   <main>
-    <!-- Heart bridge: hero to memory lane -->
-    <div class="bridge bridge-1" aria-hidden="true"><p class="bridge-text">First, a walk down memory lane</p></div>
-
-    <!-- 2. Memory lane: garden theme, photos slide in from the sides -->
-    <section class="scene scene-garden" id="lane-section">
-      <div class="inner">
+    <!-- Page 1: memory lane -->
+    <section class="page" id="memories" style="--pr:-.4deg">
+      <div class="sheet sheet-lilac" style="--torn: var(--torn-a)">
+        <svg class="doodle dd-flower" viewBox="0 0 70 90" style="--w:62px" aria-hidden="true"><use href="#g-flower"/></svg>
         <h2>Memory lane</h2>
         <p class="lead">A few moments worth keeping.</p>
         <ol class="lane" id="lane"></ol>
+        <div class="booth" id="booth"></div>
+        <p class="rubber" aria-hidden="true">Handle with care</p>
       </div>
     </section>
 
-    <div class="bridge bridge-2" aria-hidden="true"><p class="bridge-text">Now, the goofy side</p></div>
-
-    <!-- 3. Goofy side: candy-pop theme, photos pop in -->
-    <section class="scene scene-pop" id="banter">
-      <div class="inner">
+    <!-- Page 2: goofy side -->
+    <section class="page" id="goofy" style="--pr:.5deg">
+      <div class="sheet sheet-butter" style="--torn: var(--torn-b)">
+        <p class="hint" aria-hidden="true"><span>tap them!</span><svg class="doodle" viewBox="0 0 80 60" style="--w:58px" aria-hidden="true"><use href="#g-arrow"/></svg></p>
         <h2>The goofy side</h2>
         <p class="lead">Tap a photo. Each one has opinions.</p>
         <div class="pile" id="pile"></div>
       </div>
     </section>
 
-    <div class="bridge bridge-3" aria-hidden="true"><p class="bridge-text">And 21 reasons I adore you</p></div>
+    <!-- Page: things I know about you -->
+    <section class="page" id="facts-section" style="--pr:.3deg">
+      <div class="sheet sheet-sky" style="--torn: var(--torn-b)">
+        <h2>Things I know about you</h2>
+        <p class="lead">I pay attention. Here's proof.</p>
+        <div class="facts" id="facts"></div>
+      </div>
+    </section>
 
-    <!-- 4. 21 reasons: dusk theme, flowers bloom -->
-    <section class="scene scene-dusk" id="reasons-section">
-      <div class="stars" aria-hidden="true"></div>
-      <div class="inner">
+    <!-- Page 3: 21 reasons -->
+    <section class="page" id="reasons-section" style="--pr:-.3deg">
+      <div class="sheet sheet-pink" style="--torn: var(--torn-a)">
+        <svg class="doodle dd-a" viewBox="0 0 60 58" style="--w:50px" aria-hidden="true"><use href="#g-star"/></svg>
+        <svg class="doodle dd-b" viewBox="0 0 60 56" style="--w:44px" aria-hidden="true"><use href="#g-heart"/></svg>
         <h2>21 reasons</h2>
-        <p class="lead">One for every year. Tap a flower to open it.</p>
+        <p class="lead">One for every year. Tap a sticker to read it.</p>
         <div class="reasons" id="reasons"></div>
         <p class="count" id="count" aria-live="polite">0 of 21 opened</p>
+        <aside class="prize" id="prize" hidden>
+          <svg class="bloom pin pz" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+          <svg class="clip" viewBox="0 0 32 70" aria-hidden="true"><path d="M12 46 L12 14 C12 2 26 2 26 14 L26 52 C26 66 6 66 6 52 L6 20"/></svg>
+          <h3 id="prizeTitle"></h3>
+          <p id="prizeText"></p>
+          <p class="prize-fine" id="prizeFine"></p>
+        </aside>
       </div>
     </section>
 
-    <div class="bridge bridge-4" aria-hidden="true"><p class="bridge-text">Time to dance</p></div>
-
-    <!-- 5. Dance floor: disco theme, spotlights sweep in -->
-    <section class="scene scene-disco" id="music">
-      <div class="beam beam-l" aria-hidden="true"></div>
-      <div class="beam beam-r" aria-hidden="true"></div>
-      <div class="inner center">
-        <h2>Dance floor</h2>
-        <p class="lead">Press play. No one's watching, I promise.</p>
-        <button class="btn" id="danceBtn" aria-pressed="false">Play and dance</button>
-        <p class="note" id="songNote"></p>
-        <div class="dance-row" id="danceRow"></div>
-      </div>
-    </section>
-
-    <div class="bridge bridge-5" aria-hidden="true"><p class="bridge-text">One last thing</p></div>
-
-    <!-- 6. Finale: night theme, curtains open -->
-    <section class="scene scene-night" id="finale">
-      <div class="curtain curtain-l" aria-hidden="true"></div>
-      <div class="curtain curtain-r" aria-hidden="true"></div>
-      <div class="inner center">
-        <h2>Make a wish</h2>
-        <div class="cake" id="cake" aria-hidden="true">
-          <div class="candles" id="candles"></div>
-          <div class="tier tier-top"></div>
-          <div class="tier tier-bottom"></div>
-          <div class="plate"></div>
+    <!-- Page 4: her song -->
+    <section class="page music" id="music" style="--pr:.4deg">
+      <div class="sheet sheet-mint" style="--torn: var(--torn-b)">
+        <svg class="doodle dd-notes" viewBox="0 0 60 58" style="--w:56px" aria-hidden="true"><use href="#g-notes"/></svg>
+        <div class="ticket" aria-hidden="true"><b>Admit one</b><span>Penny's 21st</span></div>
+        <h2>Her song</h2>
+        <div class="song">
+          <div class="record" aria-hidden="true"><div class="record-label">21</div></div>
+          <div>
+            <p class="lead">Press play and dance. No one's watching, I promise.</p>
+            <p class="song-title" id="songTitle">Her song</p>
+            <p class="song-artist" id="songArtist"></p>
+            <button class="btn" id="playBtn" aria-pressed="false">Play her song</button>
+            <p class="note" id="songNote" aria-live="polite"></p>
+          </div>
         </div>
-        <button class="btn" id="blowBtn">Blow out the candles</button>
+      </div>
+    </section>
+
+    <!-- Page: open when... -->
+    <section class="page" id="open-section" style="--pr:-.4deg">
+      <div class="sheet sheet-lilac" style="--torn: var(--torn-a)">
+        <h2>Open when...</h2>
+        <p class="lead">Little letters for the days you need them. Open one whenever you like.</p>
+        <div class="envs" id="envs"></div>
+      </div>
+    </section>
+
+    <!-- Page: from the people who love you -->
+    <section class="page" id="from-section" style="--pr:.4deg">
+      <div class="sheet sheet-butter" style="--torn: var(--torn-b)">
+        <h2>From the people who love you</h2>
+        <p class="lead">I asked them to say a few words.</p>
+        <div class="notes" id="notes"></div>
+      </div>
+    </section>
+
+    <!-- Page: scratch-off card -->
+    <section class="page" id="gift-section" style="--pr:-.3deg">
+      <div class="sheet sheet-pink" style="--torn: var(--torn-a)">
+        <h2>One more thing</h2>
+        <p class="lead">There's something hidden under here.</p>
+        <div class="scratch" id="scratch">
+          <svg class="bloom pin sc-a" viewBox="0 0 80 100" style="--petal:#ffd23f;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
+          <svg class="bloom pin sc-b" viewBox="0 0 80 100" style="--petal:#fffdf7;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+          <div class="scratch-under"><h3 id="scratchTitle"></h3><p id="scratchText"></p></div>
+          <canvas id="scratchCanvas" tabindex="0" role="button" aria-label="Scratch card. Press Enter to reveal."></canvas>
+        </div>
+        <p class="scratch-hint">Use your finger or the mouse.</p>
+      </div>
+    </section>
+
+    <!-- Page 5: make a wish -->
+    <section class="page" id="finale" style="--pr:-.2deg">
+      <div class="sheet sheet-night" style="--torn: var(--torn-a)">
+        <svg class="doodle dd-s1" viewBox="0 0 60 60" style="--w:46px" aria-hidden="true"><use href="#g-sparkle"/></svg>
+        <svg class="doodle dd-s2" viewBox="0 0 60 60" style="--w:36px" aria-hidden="true"><use href="#g-sparkle"/></svg>
+        <div class="center">
+          <h2>Make a wish</h2>
+          <div class="cake" aria-hidden="true">
+            <svg id="cakeSvg" viewBox="0 30 360 280" role="presentation" focusable="false">
+              <defs>
+                <radialGradient id="plateG" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#fffdf7"/><stop offset=".75" stop-color="#ece5f7"/><stop offset="1" stop-color="#cfc3e6"/></radialGradient>
+                <linearGradient id="spongeL" x1="0" x2="1"><stop offset="0" stop-color="#a287d3"/><stop offset=".3" stop-color="#d6c2f3"/><stop offset=".62" stop-color="#cbb5ee"/><stop offset="1" stop-color="#9b7ccb"/></linearGradient>
+                <linearGradient id="spongeP" x1="0" x2="1"><stop offset="0" stop-color="#e48fb0"/><stop offset=".3" stop-color="#fbc9db"/><stop offset=".62" stop-color="#f6b7cf"/><stop offset="1" stop-color="#d98aab"/></linearGradient>
+                <linearGradient id="shadeV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1d66" stop-opacity="0"/><stop offset="1" stop-color="#3b1d66" stop-opacity=".22"/></linearGradient>
+                <radialGradient id="topL" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#f8f3ff"/><stop offset="1" stop-color="#e0d2f6"/></radialGradient>
+                <radialGradient id="topP" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fff2f7"/><stop offset="1" stop-color="#f8cfe0"/></radialGradient>
+                <radialGradient id="dollop" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2d7f5"/></radialGradient>
+                <radialGradient id="glowG"><stop offset="0" stop-color="#ffd870" stop-opacity=".5"/><stop offset="1" stop-color="#ffd870" stop-opacity="0"/></radialGradient>
+                <linearGradient id="flameG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff9a3c"/><stop offset=".55" stop-color="#ffd23f"/><stop offset="1" stop-color="#fff2b0"/></linearGradient>
+                <pattern id="stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="6" fill="#fff" fill-opacity=".55"/></pattern>
+                <filter id="blur6" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+                <filter id="soft" x="-5%" y="-10%" width="110%" height="150%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.3" flood-color="#3b1d66" flood-opacity=".28"/></filter>
+              </defs>
+              <ellipse cx="180" cy="294" rx="160" ry="10" fill="#000" opacity=".4" filter="url(#blur6)"/>
+              <ellipse cx="180" cy="272" rx="172" ry="28" fill="url(#plateG)" stroke="#b9a9d8" stroke-opacity=".6"/>
+              <ellipse cx="180" cy="270" rx="148" ry="21" fill="#f6f1fd" stroke="#d9cfee"/>
+              <path d="M50 196 L50 262 A130 26 0 0 0 310 262 L310 196 Z" fill="url(#spongeL)"/>
+              <path d="M50 196 L50 262 A130 26 0 0 0 310 262 L310 196 Z" fill="url(#shadeV)"/>
+              <ellipse cx="180" cy="196" rx="130" ry="26" fill="url(#topL)"/>
+              <ellipse cx="180" cy="192" rx="98" ry="20" fill="#3b1d66" opacity=".2" filter="url(#blur6)"/>
+              <g id="decoBottom"></g>
+              <path d="M95 128 L95 188 A85 17 0 0 0 265 188 L265 128 Z" fill="url(#spongeP)"/>
+              <path d="M95 128 L95 188 A85 17 0 0 0 265 188 L265 128 Z" fill="url(#shadeV)"/>
+              <ellipse cx="180" cy="128" rx="85" ry="17" fill="url(#topP)"/>
+              <g id="decoTop"></g>
+              <g id="candles"></g>
+            </svg>
+          </div>
+          <p class="wish-line" id="wishLine">Close your eyes. Make a wish. Don't tell me.</p>
+          <button class="btn" id="blowBtn">Blow out the candles</button>
+        </div>
         <article class="letter" id="letter" hidden>
-          <h3>Estelle, my Penny,</h3>
-          <!-- EDIT THIS LETTER: make it yours -->
-          <p>Twenty-one looks good on you. Thank you for being so gentle with the world, and for making my days softer just by being in them.</p>
-          <p>I hope today is full of flowers, music, dancing and cake.</p>
-          <p>Happy birthday. I love you.</p>
-          <p class="sign">John</p>
+          <span class="tape" style="--tape: rgba(255,210,63,.9); --tr:2deg" aria-hidden="true"></span>
+          <svg class="bloom pin lf-a" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+          <svg class="bloom pin lf-b" viewBox="0 0 80 100" style="--petal:#ffd23f;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
+          <svg class="bloom pin lf-c" viewBox="0 0 80 100" style="--petal:#fffdf7;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+          <h3>Happy Birthday, my love! ❤️</h3>
+          <!-- EDIT THIS LETTER: it is all plain text between the <p> tags -->
+          <p>Today is a very special day because it marks the day someone as beautiful and amazing as you came into this world. I wish I could find the perfect words to explain how much you mean to me, but honestly, sometimes words are not enough to express what my heart feels for you.</p>
+          <p>First, I want you to know how grateful I am to have you in my life. Meeting you and having you as part of my journey is something I never want to take for granted. You have become someone incredibly special to me, someone whose presence makes my days brighter and whose happiness matters deeply to me. Even on ordinary days, just knowing that I have you makes life feel a little more beautiful.</p>
+          <p>Baby, I hope you never doubt how special you are. You are beautiful, not just because of your appearance, but because of the person you are. Your smile, your personality, your little ways, and everything that makes you who you are make you precious to me. I love the little things about you, even those things you might not notice about yourself.</p>
+          <p>As you celebrate another year of life, I pray that God blesses you beyond your expectations. May He guide your steps, protect you wherever you go, give you strength whenever life becomes difficult, and open doors that lead you towards your dreams. May this new chapter bring you genuine happiness, peace of mind, good health, success, and countless reasons to smile.</p>
+          <p>I also want you to know that I don't just wish to be part of your happy moments. I want to be someone you can lean on when things get difficult, someone who listens when you need to talk, someone who encourages you when you feel discouraged, and someone who reminds you of your worth when you forget it. I want us to keep growing, learning, understanding each other, and creating beautiful memories together.</p>
+          <p>I know neither of us is perfect, and relationships are not always going to be easy. But I believe that what makes love special is the willingness to keep choosing each other, communicating, forgiving, and growing together. I hope we continue building something beautiful, something filled with honesty, respect, patience, laughter, and genuine love.</p>
+          <p>If I could give you one gift today, it would be the ability to see yourself through my eyes, even for a moment. Perhaps then you would understand just how precious you are to me and how much happiness you bring into my life.</p>
+          <p>Thank you for being you, Estelle. Thank you for the smiles, the conversations, the memories, and the little moments that mean more to me than you probably realize.</p>
+          <p>As you blow out your candles today, I hope you make wishes as big as your dreams. Never stop believing in yourself, never settle for less than you deserve, and never allow the challenges of life to make you forget how amazing you are.</p>
+          <p>Happy Birthday once again, my beautiful girl. May this year be one of your best yet. I look forward to celebrating more birthdays with you, making more memories, sharing more laughter, and experiencing more beautiful moments together.</p>
+          <p>I love you, Estelle. Today, tomorrow, and through all the beautiful chapters still waiting for us. ❤️</p>
+          <p class="yours">Forever yours,</p>
+          <p class="sign">john. ❤️</p>
+          <div class="bloom-row" aria-hidden="true">
+            <svg class="bloom" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f;--w:54px"><use href="#g-bloom"/></svg>
+            <svg class="bloom" viewBox="0 0 80 100" style="--petal:#cdb8ef;--core:#ffd23f;--w:48px"><use href="#g-bloom"/></svg>
+            <svg class="bloom" viewBox="0 0 80 100" style="--petal:#ffd23f;--core:#d7321f;--w:58px"><use href="#g-bloom"/></svg>
+            <svg class="bloom" viewBox="0 0 80 100" style="--petal:#fffdf7;--core:#ffd23f;--w:48px"><use href="#g-bloom"/></svg>
+            <svg class="bloom" viewBox="0 0 80 100" style="--petal:#ff5fa8;--core:#fffdf7;--w:54px"><use href="#g-bloom"/></svg>
+          </div>
+          <p class="voice"><button class="btn btn-plum" id="voiceBtn">Hear my voice</button></p>
+          <p class="keep"><button class="btn btn-plum" id="keepBtn">Keep this letter</button><small>Save it as a PDF, or print it.</small></p>
         </article>
       </div>
     </section>
   </main>
 
+  <!-- Finale: photos arrive one by one, then settle into a big collage -->
+  <section class="reel" id="reel" hidden>
+    <div class="stage" id="stage">
+      <div class="hearts" id="hearts" aria-hidden="true"></div>
+      <p class="reel-intro">One last thing.<br>Keep scrolling.</p>
+      <div class="deck" id="deck"></div>
+      <div class="florals" id="florals" aria-hidden="true"></div>
+      <div class="wishcard" id="wishcard">
+        <svg class="bloom pin wc-a" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+        <svg class="bloom pin wc-b" viewBox="0 0 80 100" style="--petal:#cdb8ef;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
+        <svg class="bloom pin wc-c" viewBox="0 0 80 100" style="--petal:#fffdf7;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+        <h2 id="wishTitle"></h2>
+        <div id="wishText"></div>
+        <p class="wc-sign" id="wishSign"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="end">Made by John, for Penny.</footer>
+
   <dialog id="reasonDialog" aria-labelledby="reasonNum">
+    <svg class="bloom pin rd-a" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+    <svg class="bloom pin rd-b" viewBox="0 0 80 100" style="--petal:#cdb8ef;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
     <p class="dlg-num" id="reasonNum"></p>
     <p class="dlg-text" id="reasonText"></p>
-    <button class="btn btn-small" id="reasonClose">Close</button>
+    <button class="btn btn-plum" id="reasonClose">Close</button>
+  </dialog>
+
+  <dialog id="noteDialog" aria-labelledby="noteTitle">
+    <svg class="bloom pin rd-a" viewBox="0 0 80 100" style="--petal:#ff8fb5;--core:#ffd23f" aria-hidden="true"><use href="#g-bloom"/></svg>
+    <svg class="bloom pin rd-b" viewBox="0 0 80 100" style="--petal:#cdb8ef;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
+    <h3 class="note-title" id="noteTitle"></h3>
+    <p class="dlg-text note-text" id="noteText"></p>
+    <button class="btn btn-plum" id="noteClose">Close</button>
+  </dialog>
+
+  <div class="secret" id="secret" role="status" aria-live="polite"></div>
+
+  <dialog id="photoDialog" aria-label="Photo">
+    <svg class="bloom pin pd" viewBox="0 0 80 100" style="--petal:#ffd23f;--core:#d7321f" aria-hidden="true"><use href="#g-bloom"/></svg>
+    <img id="photoImg" alt="">
+    <p id="photoCap"></p>
   </dialog>
 
   <script src="script.js"></script>
