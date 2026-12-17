@@ -114,7 +114,7 @@ const FACTS = [
   {
     label: "Her song",
     value:
-      "Chai Ya Saa Kumi, was actually one of her top songs on your spotify wrapped this year",
+      "Chai Ya Saa Kumi, was actually one of your top songs on your spotify wrapped this year",
   },
   { label: "Sings", value: "Mschana ako na sauti nyororo" },
   { label: "Signature move", value: "A pout and a peace sign" },
