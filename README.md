@@ -6,6 +6,12 @@
 3. Right-click `index.html` and choose "Open with Live Server".
 4. The countdown lock is on, so you will see "Not yet, Penny". Add `?preview` to the address to see the real site, for example `http://127.0.0.1:5500/index.html?preview`.
 
+## How it works
+The site is a book. The cover opens onto the first page, and every page turns with the Next and Back buttons. She can also swipe left and right, or use the arrow keys on a computer. Long pages (like the letter) scroll inside the page.
+
+## Keeping it smooth
+The paper grain and desk weave are two tiny pictures, `images/noise.png` and `images/linen.png`; they must be uploaded with the rest. The finale photos in `images/gallery/` are sized for phones (900 px), so keep any new ones about that size.
+
 ## Folders
 - `images/`: her photos (memory lane, goofy side, strips).
 - `images/gallery/`: the finale photos, already resized and named `01_jpg.jpeg` up to `30_jpg.jpeg`. To add more, save them here as `31_jpg.jpeg`, `32_jpg.jpeg` and so on (raise `GALLERY_MAX` in `script.js` if you go past 30). `GALLERY_SKIP` lists photos left out, and `GALLERY_FOCUS` says which part of each photo stays in view.

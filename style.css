@@ -13,9 +13,11 @@
   --heart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E");
   --display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
   --hand: "Gaegu", "Comic Sans MS", cursive;
-  --torn-a: polygon(0% 2px, 2.5% 3px, 5% 2px, 7.5% 3px, 10% 4px, 12.5% 0px, 15% 0px, 17.5% 3px, 20% 1px, 22.5% 0px, 25% 5px, 27.5% 5px, 30% 8px, 32.5% 8px, 35% 9px, 37.5% 6px, 40% 7px, 42.5% 11px, 45% 11px, 47.5% 11px, 50% 11px, 52.5% 7px, 55% 9px, 57.5% 10px, 60% 8px, 62.5% 3px, 65% 7px, 67.5% 7px, 70% 9px, 72.5% 11px, 75% 11px, 77.5% 11px, 80% 10px, 82.5% 11px, 85% 10px, 87.5% 11px, 90% 11px, 92.5% 7px, 95% 3px, 97.5% 1px, 100% 5px, 100% calc(100% - 11px), 97.5% calc(100% - 6px), 95% calc(100% - 2px), 92.5% calc(100% - 4px), 90% calc(100% - 2px), 87.5% calc(100% - 6px), 85% calc(100% - 5px), 82.5% calc(100% - 10px), 80% calc(100% - 6px), 77.5% calc(100% - 3px), 75% calc(100% - 6px), 72.5% calc(100% - 9px), 70% calc(100% - 10px), 67.5% calc(100% - 7px), 65% calc(100% - 11px), 62.5% calc(100% - 8px), 60% calc(100% - 4px), 57.5% calc(100% - 9px), 55% calc(100% - 11px), 52.5% calc(100% - 11px), 50% calc(100% - 8px), 47.5% calc(100% - 11px), 45% calc(100% - 11px), 42.5% calc(100% - 11px), 40% calc(100% - 11px), 37.5% calc(100% - 11px), 35% calc(100% - 8px), 32.5% calc(100% - 11px), 30% calc(100% - 11px), 27.5% calc(100% - 11px), 25% calc(100% - 11px), 22.5% calc(100% - 9px), 20% calc(100% - 7px), 17.5% calc(100% - 3px), 15% calc(100% - 2px), 12.5% calc(100% - 1px), 10% calc(100% - 3px), 7.5% calc(100% - 4px), 5% calc(100% - 4px), 2.5% calc(100% - 6px), 0% calc(100% - 4px));
-  --torn-b: polygon(0% 5px, 2.5% 5px, 5% 9px, 7.5% 9px, 10% 9px, 12.5% 10px, 15% 7px, 17.5% 7px, 20% 8px, 22.5% 11px, 25% 7px, 27.5% 5px, 30% 1px, 32.5% 4px, 35% 6px, 37.5% 1px, 40% 6px, 42.5% 11px, 45% 11px, 47.5% 11px, 50% 8px, 52.5% 3px, 55% 3px, 57.5% 0px, 60% 0px, 62.5% 0px, 65% 0px, 67.5% 0px, 70% 0px, 72.5% 3px, 75% 4px, 77.5% 5px, 80% 5px, 82.5% 7px, 85% 6px, 87.5% 4px, 90% 9px, 92.5% 11px, 95% 11px, 97.5% 11px, 100% 9px, 100% calc(100% - 8px), 97.5% calc(100% - 5px), 95% calc(100% - 0px), 92.5% calc(100% - 0px), 90% calc(100% - 0px), 87.5% calc(100% - 0px), 85% calc(100% - 1px), 82.5% calc(100% - 0px), 80% calc(100% - 2px), 77.5% calc(100% - 0px), 75% calc(100% - 0px), 72.5% calc(100% - 1px), 70% calc(100% - 0px), 67.5% calc(100% - 3px), 65% calc(100% - 0px), 62.5% calc(100% - 0px), 60% calc(100% - 3px), 57.5% calc(100% - 5px), 55% calc(100% - 9px), 52.5% calc(100% - 6px), 50% calc(100% - 2px), 47.5% calc(100% - 3px), 45% calc(100% - 7px), 42.5% calc(100% - 10px), 40% calc(100% - 7px), 37.5% calc(100% - 6px), 35% calc(100% - 10px), 32.5% calc(100% - 11px), 30% calc(100% - 7px), 27.5% calc(100% - 7px), 25% calc(100% - 3px), 22.5% calc(100% - 6px), 20% calc(100% - 11px), 17.5% calc(100% - 9px), 15% calc(100% - 4px), 12.5% calc(100% - 5px), 10% calc(100% - 2px), 7.5% calc(100% - 3px), 5% calc(100% - 0px), 2.5% calc(100% - 0px), 0% calc(100% - 2px));
-  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --tear-top-a: polygon(0% 4px, 2.5% 4px, 5% 3px, 7.5% 4px, 10% 5px, 12.5% 2px, 15% 1px, 17.5% 4px, 20% 2px, 22.5% 1px, 25% 5px, 27.5% 5px, 30% 7px, 32.5% 7px, 35% 8px, 37.5% 6px, 40% 7px, 42.5% 10px, 45% 10px, 47.5% 11px, 50% 11px, 52.5% 8px, 55% 10px, 57.5% 10px, 60% 9px, 62.5% 5px, 65% 8px, 67.5% 8px, 70% 9px, 72.5% 11px, 75% 11px, 77.5% 11px, 80% 10px, 82.5% 11px, 85% 11px, 87.5% 11px, 90% 11px, 92.5% 8px, 95% 5px, 97.5% 3px, 100% 6px, 100% 100%, 0% 100%);
+  --tear-bot-a: polygon(0% 0%, 100% 0%, 100% 12px, 97.5% 12px, 95% 12px, 92.5% 12px, 90% 12px, 87.5% 10px, 85% 12px, 82.5% 11px, 80% 8px, 77.5% 5px, 75% 8px, 72.5% 8px, 70% 11px, 67.5% 11px, 65% 10px, 62.5% 9px, 60% 12px, 57.5% 12px, 55% 11px, 52.5% 9px, 50% 8px, 47.5% 10px, 45% 12px, 42.5% 11px, 40% 8px, 37.5% 5px, 35% 2px, 32.5% 2px, 30% 4px, 27.5% 6px, 25% 8px, 22.5% 8px, 20% 10px, 17.5% 8px, 15% 5px, 12.5% 2px, 10% 2px, 7.5% 2px, 5% 2px, 2.5% 2px, 0% 5px);
+  --tear-top-b: polygon(0% 6px, 2.5% 6px, 5% 9px, 7.5% 9px, 10% 9px, 12.5% 10px, 15% 7px, 17.5% 8px, 20% 9px, 22.5% 11px, 25% 8px, 27.5% 6px, 30% 3px, 32.5% 5px, 35% 7px, 37.5% 3px, 40% 7px, 42.5% 11px, 45% 11px, 47.5% 11px, 50% 8px, 52.5% 4px, 55% 5px, 57.5% 1px, 60% 1px, 62.5% 1px, 65% 1px, 67.5% 1px, 70% 1px, 72.5% 4px, 75% 4px, 77.5% 5px, 80% 5px, 82.5% 6px, 85% 6px, 87.5% 4px, 90% 8px, 92.5% 11px, 95% 11px, 97.5% 11px, 100% 10px, 100% 100%, 0% 100%);
+  --tear-bot-b: polygon(0% 0%, 100% 0%, 100% 4px, 97.5% 5px, 95% 2px, 92.5% 2px, 90% 4px, 87.5% 2px, 85% 3px, 82.5% 2px, 80% 3px, 77.5% 6px, 75% 6px, 72.5% 10px, 70% 6px, 67.5% 2px, 65% 5px, 62.5% 5px, 60% 2px, 57.5% 2px, 55% 5px, 52.5% 2px, 50% 2px, 47.5% 3px, 45% 2px, 42.5% 5px, 40% 2px, 37.5% 6px, 35% 3px, 32.5% 5px, 30% 6px, 27.5% 9px, 25% 7px, 22.5% 7px, 20% 6px, 17.5% 4px, 15% 2px, 12.5% 2px, 10% 3px, 7.5% 7px, 5% 9px, 2.5% 8px, 0% 7px);
+  --noise: url("images/noise.png");
   --squiggle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='130' height='12' viewBox='0 0 130 12'%3E%3Cpath d='M3 6 Q 13 0 23 6 T 43 6 T 63 6 T 83 6 T 103 6 T 123 6' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 
@@ -26,10 +28,7 @@ body {
   margin: 0;
   /* a faint linen weave so the pages look like they lie on a real surface */
   background-color: var(--desk);
-  background-image:
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 4px),
-    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.07) 0 1px, transparent 1px 4px),
-    var(--noise);
+  background-image: url("images/linen.png"), var(--noise);
   color: var(--ink);
   font: 400 1.35rem/1.45 var(--hand);
 }
@@ -130,15 +129,22 @@ h2::after {
 .page {
   position: relative; width: min(94%, 66rem); margin: 0 auto 3.5rem;
   transform: rotate(var(--pr, 0deg));
-  filter: drop-shadow(0 10px 14px rgba(10, 4, 24, 0.5));
 }
 .page:first-of-type { margin-top: 1rem; }
 .sheet {
   position: relative;
   padding: clamp(3rem, 6vw, 4.5rem) clamp(1.25rem, 5vw, 3.5rem);
   background-color: var(--sheet); background-image: var(--noise);
-  clip-path: var(--torn);
+  box-shadow: 0 12px 16px rgba(10, 4, 24, 0.45);
 }
+.sheet::before, .sheet::after {
+  content: ""; position: absolute; left: 0; right: 0; height: 13px; pointer-events: none;
+  background-color: var(--sheet); background-image: var(--noise);
+}
+.sheet::before { top: -12px; clip-path: var(--tt); }
+.sheet::after { bottom: -12px; clip-path: var(--tb); }
+.tear-a { --tt: var(--tear-top-a); --tb: var(--tear-bot-a); }
+.tear-b { --tt: var(--tear-top-b); --tb: var(--tear-bot-b); }
 .sheet-lilac { --sheet: var(--lilac); padding-bottom: 6.5rem; }
 .sheet-butter { --sheet: var(--butter); }
 .sheet-pink { --sheet: var(--pink); }
@@ -239,17 +245,26 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 .note { min-height: 1.5em; margin: 1rem 0 0; font-size: 1.35rem; }
 
 /* Make a wish */
-.cake { width: min(100%, 380px); margin: 1rem auto 1.4rem; }
+.cake { position: relative; width: min(100%, 380px); margin: 1rem auto 1.4rem; }
+.cake .candle-layer { position: absolute; inset: 0; pointer-events: none; }
 .cake svg { display: block; width: 100%; height: auto; overflow: visible; }
-/* candles sway a little, flames waver on their own rhythm */
-.c { transform-box: fill-box; transform-origin: 50% 100%; animation: sway var(--sd, 3s) ease-in-out var(--dl, 0s) infinite alternate; }
+/* candles: plain elements; sway and flicker are transform animations, which run on the graphics chip */
+.cd { position: absolute; aspect-ratio: 6.4 / 26; transform: translate(-50%, -100%); }
+.cd-foot { position: absolute; left: -35%; right: -35%; bottom: -4%; height: 8%; border-radius: 50%; background: rgba(59, 29, 102, 0.22); }
+.cd-sway { position: absolute; inset: 0; transform-origin: 50% 100%; animation: sway var(--sd, 3s) ease-in-out var(--dl, 0s) infinite alternate; }
 @keyframes sway { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
-.flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker var(--fd, 0.55s) ease-in-out var(--dl, 0s) infinite alternate; transition: opacity 0.45s; }
-@keyframes flicker { from { transform: scale(1, 1) skewX(-5deg); } to { transform: scale(1.07, 0.93) skewX(5deg); } }
-.flame.out { opacity: 0; }
-.smoke { fill: none; stroke: rgba(255, 255, 255, 0.75); stroke-width: 1.4; stroke-linecap: round; opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; }
-.flame.out ~ .smoke { animation: smoke 1.8s ease-out forwards; }
-@keyframes smoke { 0% { opacity: 0.85; transform: translateY(0) scaleY(0.5); } 100% { opacity: 0; transform: translateY(-16px) scaleY(1.15); } }
+.cd-body { position: absolute; inset: 0; border-radius: 2px; background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.55) 0 3px, transparent 3px 6px), var(--cc); box-shadow: inset 2px 0 0 rgba(255, 255, 255, 0.35); }
+.cd-wick { position: absolute; left: 44%; width: 12%; bottom: 100%; height: 14%; background: #3a2a2a; border-radius: 1px; }
+.cd-flame { position: absolute; left: 50%; bottom: 112%; width: 125%; aspect-ratio: 8 / 22; margin-left: -62.5%; transform-origin: 50% 100%;
+  background: radial-gradient(ellipse at 50% 70%, #fffbe3 0 22%, #ffd23f 55%, #ff9a3c 100%);
+  clip-path: polygon(50% 0, 68% 22%, 90% 55%, 86% 82%, 50% 100%, 14% 82%, 10% 55%, 32% 22%);
+  animation: flicker var(--fd, 0.55s) ease-in-out var(--dl, 0s) infinite alternate; transition: opacity 0.45s; }
+@keyframes flicker { from { transform: scale(1, 1) skewX(-5deg); } to { transform: scale(1.08, 0.93) skewX(5deg); } }
+.cd-glow { position: absolute; left: 50%; top: 45%; width: 380%; aspect-ratio: 1; margin: -190% 0 0 -190%; border-radius: 50%; background: radial-gradient(circle, rgba(255, 216, 112, 0.5), rgba(255, 216, 112, 0) 70%); clip-path: none; }
+.cd.out .cd-flame { opacity: 0; }
+.cd-smoke { position: absolute; left: 30%; width: 40%; bottom: 112%; height: 90%; border-radius: 50%; background: linear-gradient(to top, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0)); opacity: 0; transform-origin: 50% 100%; }
+.cd.out .cd-smoke { animation: smoke 1.8s ease-out forwards; }
+@keyframes smoke { 0% { opacity: 0.8; transform: translateY(0) scale(0.6, 0.5); } 100% { opacity: 0; transform: translateY(-40%) scale(1.3, 1.2); } }
 
 .letter {
   --lh: 32px; --ml: 2.9rem;
@@ -348,7 +363,7 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 
 /* ---------- Page ribbon ---------- */
 .ribbon {
-  position: fixed; top: 0; right: 16px; z-index: 5;
+  position: fixed; top: 0; right: 16px; z-index: 200;
   width: 38px; height: 80px; padding-top: 9px;
   display: flex; flex-direction: column; align-items: center; line-height: 1;
   background: var(--poppy); color: var(--paper);
@@ -398,7 +413,7 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 
 /* ---------- Music on/off ---------- */
 .mute {
-  position: fixed; left: 14px; bottom: 14px; z-index: 5;
+  position: fixed; left: 12px; top: 12px; z-index: 200;
   width: 54px; height: 54px; padding: 0;
   display: grid; place-items: center;
   background: var(--paper); color: var(--ink);
@@ -408,7 +423,10 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 }
 .mute:hover { transform: scale(1.07); }
 .mute svg { width: 28px; height: auto; fill: none; stroke: currentColor; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
-.mute.off::after { content: ""; position: absolute; width: 4px; height: 38px; border-radius: 2px; background: var(--poppy); rotate: 45deg; }
+.mute.waiting::before { content: ""; position: absolute; inset: -3px; border: 3px solid var(--sun); border-radius: 50%; pointer-events: none; animation: ring 1.8s ease-out infinite; }
+@keyframes ring { from { transform: scale(1); opacity: 0.9; } to { transform: scale(1.6); opacity: 0; } }
+.mute-tip { position: absolute; left: calc(100% + 10px); top: 50%; translate: 0 -50%; white-space: nowrap; padding: 0.3rem 0.9rem; background: var(--butter); color: var(--ink); border: 3px solid var(--ink); border-radius: 999px; box-shadow: 0 3px 0 var(--ink); font-size: 1.2rem; font-weight: 700; pointer-events: none; }
+.mute.waiting::after, .mute.off::after { content: ""; position: absolute; width: 4px; height: 38px; border-radius: 2px; background: var(--poppy); rotate: 45deg; }
 .sound-hint { display: block; margin-top: 1rem; font-size: 1.3rem; }
 
 /* ---------- Colourful flowers and livelier cards ---------- */
@@ -442,7 +460,7 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 .is-locked > *:not(#lock):not(.sprite):not(script) { display: none !important; }
 .lock { display: none; min-height: 100svh; place-items: center; padding: 2rem 1.25rem; text-align: center; }
 .is-locked .lock { display: grid; }
-.lock-card { position: relative; width: min(100%, 30rem); padding: 2.8rem 1.4rem 2.2rem; background: var(--butter); border-radius: 6px; transform: rotate(-1.2deg); box-shadow: 0 8px 0 rgba(0, 0, 0, 0.2); }
+.lock-card { position: relative; width: min(100%, 30rem); padding: 2.8rem 1.4rem 3.4rem; background: var(--butter); border-radius: 6px; transform: rotate(-1.2deg); box-shadow: 0 8px 0 rgba(0, 0, 0, 0.2); }
 .lock-card h1 { font-size: clamp(2.3rem, 9vw, 3.3rem); }
 .lock-card p { margin: 0.8rem 0 1.6rem; font-size: 1.6rem; }
 .count-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; }
@@ -450,6 +468,18 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 .count-box b { display: block; font: 400 1.8rem/1 var(--display); }
 .count-box span { font-size: 1.1rem; font-weight: 700; }
 .lock-card .lock-date { margin: 1.6rem 0 0; font-size: 1.4rem; }
+.lock-pet {
+  position: absolute; right: -12px; top: -128px; height: 160px; width: auto; max-width: 48%; object-fit: contain; rotate: 7deg;
+  filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 9px 8px rgba(0, 0, 0, 0.35));
+  transform-origin: 50% 100%; animation: pet 3.4s ease-in-out infinite alternate;
+}
+@keyframes pet { to { rotate: 2deg; translate: 0 -5px; } }
+.lock-waves { position: absolute; left: 0; right: 0; bottom: 0; height: 34px; border-radius: 0 0 6px 6px; overflow: hidden; pointer-events: none; }
+.lock-waves::before, .lock-waves::after { content: ""; position: absolute; inset: 0; background-repeat: repeat-x; background-position: bottom; }
+.lock-waves::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 34'%3E%3Cpath d='M0 18 Q20 2 40 18 T80 18 V34 H0 Z' fill='%2380b6e3'/%3E%3C/svg%3E"); background-size: 80px 34px; background-position: 20px bottom; }
+.lock-waves::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 34'%3E%3Cpath d='M0 24 Q20 8 40 24 T80 24 V34 H0 Z' fill='%23a9d3f5'/%3E%3C/svg%3E"); background-size: 80px 34px; }
+.lk-c { bottom: 22px; left: -16px; --w: 58px; rotate: -12deg; }
+.lk-d { bottom: 26px; right: -12px; --w: 50px; rotate: 14deg; }
 .lk-a { top: -30px; left: -16px; --w: 70px; rotate: -12deg; }
 .lk-b { top: -22px; right: -12px; --w: 56px; rotate: 12deg; }
 
@@ -502,6 +532,7 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 .pinned:nth-child(4n+3) { --c: var(--lilac); --r: -0.8deg; }
 .pinned:nth-child(4n)   { --c: var(--paper); --r: 1.6deg; }
 .pinned .vclip { display: block; width: 100%; max-height: 68svh; margin: 0 0 0.8rem; background: var(--ink); border: 3px solid var(--ink); border-radius: 12px; object-fit: contain; }
+.pinned.has-video { transform: none; }
 .pinned p { margin: 0 0 0.7rem; font-size: 1.4rem; line-height: 1.3; }
 .pinned b { font: 400 1.25rem var(--display); }
 
@@ -526,7 +557,7 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 .stamp { padding: 0; border: 0; cursor: pointer; }
 .stamp:active { scale: 0.94; }
 .secret {
-  position: fixed; left: 50%; bottom: 22px; z-index: 30; max-width: min(88vw, 24rem);
+  position: fixed; left: 50%; bottom: 84px; z-index: 300; max-width: min(88vw, 24rem);
   padding: 1rem 1.4rem; background: var(--butter); border-radius: 6px;
   box-shadow: 0 10px 24px rgba(10, 4, 24, 0.5);
   font-size: 1.5rem; line-height: 1.25; text-align: center;
@@ -535,8 +566,8 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 }
 .secret.show { opacity: 1; transform: translate(-50%, 0) rotate(-1.5deg); }
 .hb {
-  position: fixed; z-index: 40; left: var(--bx); top: var(--by); width: var(--s); aspect-ratio: 1; pointer-events: none;
-  background: var(--c); -webkit-mask: var(--heart) center / contain no-repeat; mask: var(--heart) center / contain no-repeat;
+  position: fixed; z-index: 500; left: var(--bx); top: var(--by); width: var(--s); aspect-ratio: 1; pointer-events: none;
+  background: center / contain no-repeat;
   animation: burst 1.4s ease-out forwards;
 }
 @keyframes burst {
@@ -552,9 +583,14 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
 .hearts { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 .fh {
   position: absolute; top: -12svh; left: var(--l); width: var(--s); aspect-ratio: 1; opacity: 0.85;
-  background: var(--c); -webkit-mask: var(--heart) center / contain no-repeat; mask: var(--heart) center / contain no-repeat;
+  background: center / contain no-repeat;
   animation: fall var(--d) linear var(--dl) infinite; animation-play-state: paused;
 }
+.h0 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff8fb5' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E"); }
+.h1 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff5fa8' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E"); }
+.h2 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23cdb8ef' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E"); }
+.h3 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d7321f' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E"); }
+.h4 { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd23f' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E"); }
 .stage.on .fh { animation-play-state: running; }
 @keyframes fall { to { transform: translate(var(--dx), 126svh) rotate(var(--rot)); } }
 .deck { position: absolute; inset: 0; z-index: 2; }
@@ -562,7 +598,7 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
   position: absolute; left: 50%; top: 50%; width: var(--pw); height: var(--ph);
   margin: calc(var(--ph) / -2) 0 0 calc(var(--pw) / -2);
   padding: 8px; background: var(--fc, var(--paper)); border-radius: 3px;
-  box-shadow: 0 3px 0 rgba(31, 26, 58, 0.2), 0 12px 22px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 2px 0 rgba(31, 26, 58, 0.25), 0 6px 10px rgba(0, 0, 0, 0.35);
   opacity: 0; transform: translate(var(--sx), calc(var(--sy) + 80px)) rotate(var(--sr)) scale(0.5);
   transition: transform 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.1), opacity 0.6s;
 }
@@ -602,6 +638,27 @@ dialog::backdrop { background: rgba(36, 21, 64, 0.8); }
   #printArea .letter { max-width: none; margin: 0; box-shadow: none; animation: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   #printArea .letter p { break-inside: avoid; }
 }
+
+/* ---------- The book: one page at a time ---------- */
+body.has-book { overflow: hidden; height: 100svh; }
+.book { position: fixed; inset: 0; z-index: 1; overflow: hidden; perspective: 2200px; }
+.leaf {
+  position: absolute; inset: 0; z-index: var(--z, 1);
+  overflow-x: clip; overflow-y: auto; overscroll-behavior: contain;
+  padding: 1rem 0 6.5rem; outline: none;
+  visibility: hidden; pointer-events: none; backface-visibility: hidden;
+  transform-origin: calc(50% - min(47vw, 33rem)) 50%;           /* the spine is the page's left edge */
+  transition: transform 1.1s cubic-bezier(0.55, 0.05, 0.3, 1);
+}
+.leaf.show { visibility: visible; will-change: transform; }
+.leaf.warm:not(.show) { visibility: visible; opacity: 0.001; }
+.leaf:not(.show) *, .leaf:not(.show) *::before, .leaf:not(.show) *::after { animation-play-state: paused !important; }
+.leaf.current { pointer-events: auto; }
+.leaf.turned { transform: rotateY(-104deg); }
+.leaf-cover, .leaf-full { padding: 0; }
+.leaf .page:last-of-type { margin-bottom: 0; }
+.pager { position: fixed; left: 0; right: 0; bottom: 0; z-index: 210; display: flex; justify-content: center; gap: 0.9rem; padding: 0.8rem 0.8rem calc(0.8rem + env(safe-area-inset-bottom, 0px)); pointer-events: none; }
+.pager .btn { pointer-events: auto; }
 
 .end { padding: 1rem 1rem 4rem; text-align: center; color: var(--lilac); font-size: 1.5rem; }
 

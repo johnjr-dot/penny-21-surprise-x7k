@@ -69,12 +69,19 @@
     </div>
   </div>
 
+  <!-- Turn the pages -->
+  <nav class="pager" id="pager" aria-label="Turn the pages" hidden>
+    <button class="btn btn-plum" id="pageBack">Back</button>
+    <button class="btn" id="pageNext">Next</button>
+  </nav>
+
   <!-- page ribbon: shows which page of the book she is on -->
   <div class="ribbon" id="ribbon" aria-hidden="true"><b id="ribbonNum">1</b><span id="ribbonTotal">of 5</span></div>
 
   <!-- music on/off, appears once the scrapbook is opened -->
-  <button class="mute" id="muteBtn" aria-label="Turn the music off" aria-pressed="false" hidden>
+  <button class="mute waiting" id="muteBtn" aria-label="Turn the music on" aria-pressed="false">
     <svg viewBox="0 0 60 58" aria-hidden="true"><use href="#g-notes"/></svg>
+    <span class="mute-tip" id="muteTip">Tap for music</span>
   </button>
 
   <!-- Cover -->
@@ -87,7 +94,7 @@
         <h1>Happy 21st, Penny</h1>
         <p>I made you a little scrapbook. Take your time.</p>
         <a class="btn" href="#memories">Open the scrapbook</a>
-        <small class="sound-hint">Best with the sound on.</small>
+        <small class="sound-hint">Tap to open, and the music will start.</small>
       </div>
       <figure class="photo drop" style="--n:3; --r:4deg">
         <span class="tape" style="--tape: rgba(244,140,170,.88); --tr:-4deg" aria-hidden="true"></span>
@@ -102,7 +109,7 @@
   <main>
     <!-- Page 1: memory lane -->
     <section class="page" id="memories" style="--pr:-.4deg">
-      <div class="sheet sheet-lilac" style="--torn: var(--torn-a)">
+      <div class="sheet sheet-lilac tear-a">
         <svg class="doodle dd-flower" viewBox="0 0 70 90" style="--w:62px" aria-hidden="true"><use href="#g-flower"/></svg>
         <h2>Memory lane</h2>
         <p class="lead">A few moments worth keeping.</p>
@@ -114,7 +121,7 @@
 
     <!-- Page 2: goofy side -->
     <section class="page" id="goofy" style="--pr:.5deg">
-      <div class="sheet sheet-butter" style="--torn: var(--torn-b)">
+      <div class="sheet sheet-butter tear-b">
         <p class="hint" aria-hidden="true"><span>tap them!</span><svg class="doodle" viewBox="0 0 80 60" style="--w:58px" aria-hidden="true"><use href="#g-arrow"/></svg></p>
         <h2>The goofy side</h2>
         <p class="lead">Tap a photo. Each one has opinions.</p>
@@ -124,7 +131,7 @@
 
     <!-- Page: things I know about you -->
     <section class="page" id="facts-section" style="--pr:.3deg">
-      <div class="sheet sheet-sky" style="--torn: var(--torn-b)">
+      <div class="sheet sheet-sky tear-b">
         <h2>Things I know about you</h2>
         <p class="lead">I pay attention. Here's proof.</p>
         <div class="facts" id="facts"></div>
@@ -133,7 +140,7 @@
 
     <!-- Page 3: 21 reasons -->
     <section class="page" id="reasons-section" style="--pr:-.3deg">
-      <div class="sheet sheet-pink" style="--torn: var(--torn-a)">
+      <div class="sheet sheet-pink tear-a">
         <svg class="doodle dd-a" viewBox="0 0 60 58" style="--w:50px" aria-hidden="true"><use href="#g-star"/></svg>
         <svg class="doodle dd-b" viewBox="0 0 60 56" style="--w:44px" aria-hidden="true"><use href="#g-heart"/></svg>
         <h2>21 reasons</h2>
@@ -152,7 +159,7 @@
 
     <!-- Page 4: her song -->
     <section class="page music" id="music" style="--pr:.4deg">
-      <div class="sheet sheet-mint" style="--torn: var(--torn-b)">
+      <div class="sheet sheet-mint tear-b">
         <svg class="doodle dd-notes" viewBox="0 0 60 58" style="--w:56px" aria-hidden="true"><use href="#g-notes"/></svg>
         <div class="ticket" aria-hidden="true"><b>Admit one</b><span>Penny's 21st</span></div>
         <h2>Her song</h2>
@@ -171,7 +178,7 @@
 
     <!-- Page: open when... -->
     <section class="page" id="open-section" style="--pr:-.4deg">
-      <div class="sheet sheet-lilac" style="--torn: var(--torn-a)">
+      <div class="sheet sheet-lilac tear-a">
         <h2>Open when...</h2>
         <p class="lead">Little letters for the days you need them. Open one whenever you like.</p>
         <div class="envs" id="envs"></div>
@@ -179,8 +186,8 @@
     </section>
 
     <!-- Page: from the people who love you -->
-    <section class="page" id="from-section" style="--pr:.4deg">
-      <div class="sheet sheet-butter" style="--torn: var(--torn-b)">
+    <section class="page" id="from-section" style="--pr:0deg">
+      <div class="sheet sheet-butter tear-b">
         <h2>From the people who love you</h2>
         <p class="lead">I asked them to say a few words.</p>
         <div class="notes" id="notes"></div>
@@ -189,7 +196,7 @@
 
     <!-- Page: scratch-off card -->
     <section class="page" id="gift-section" style="--pr:-.3deg">
-      <div class="sheet sheet-pink" style="--torn: var(--torn-a)">
+      <div class="sheet sheet-pink tear-a">
         <h2>One more thing</h2>
         <p class="lead">There's something hidden under here.</p>
         <div class="scratch" id="scratch">
@@ -204,7 +211,7 @@
 
     <!-- Page 5: make a wish -->
     <section class="page" id="finale" style="--pr:-.2deg">
-      <div class="sheet sheet-night" style="--torn: var(--torn-a)">
+      <div class="sheet sheet-night tear-a">
         <svg class="doodle dd-s1" viewBox="0 0 60 60" style="--w:46px" aria-hidden="true"><use href="#g-sparkle"/></svg>
         <svg class="doodle dd-s2" viewBox="0 0 60 60" style="--w:36px" aria-hidden="true"><use href="#g-sparkle"/></svg>
         <div class="center">
@@ -219,9 +226,6 @@
                 <radialGradient id="topL" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#f8f3ff"/><stop offset="1" stop-color="#e0d2f6"/></radialGradient>
                 <radialGradient id="topP" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fff2f7"/><stop offset="1" stop-color="#f8cfe0"/></radialGradient>
                 <radialGradient id="dollop" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2d7f5"/></radialGradient>
-                <radialGradient id="glowG"><stop offset="0" stop-color="#ffd870" stop-opacity=".5"/><stop offset="1" stop-color="#ffd870" stop-opacity="0"/></radialGradient>
-                <linearGradient id="flameG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff9a3c"/><stop offset=".55" stop-color="#ffd23f"/><stop offset="1" stop-color="#fff2b0"/></linearGradient>
-                <pattern id="stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="6" fill="#fff" fill-opacity=".55"/></pattern>
                 <filter id="blur6" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
                 <filter id="soft" x="-5%" y="-10%" width="110%" height="150%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.3" flood-color="#3b1d66" flood-opacity=".28"/></filter>
               </defs>
@@ -237,8 +241,8 @@
               <path d="M95 128 L95 188 A85 17 0 0 0 265 188 L265 128 Z" fill="url(#shadeV)"/>
               <ellipse cx="180" cy="128" rx="85" ry="17" fill="url(#topP)"/>
               <g id="decoTop"></g>
-              <g id="candles"></g>
             </svg>
+            <div class="candle-layer" id="candles" aria-hidden="true"></div>
           </div>
           <p class="wish-line" id="wishLine">Close your eyes. Make a wish. Don't tell me.</p>
           <button class="btn" id="blowBtn">Blow out the candles</button>
