@@ -136,7 +136,7 @@ const SECRET = "Psst. You found the secret. I love you the most.";
 
 // The countdown lock. The site stays closed until this moment (Nairobi time).
 // Write "" to turn the lock off. To test it yourself, add ?preview to the end of the address.
-const UNLOCK_AT = "";
+const UNLOCK_AT = "2026-12-19T00:00:00+03:00";
 
 // The finale: photos arrive one by one, then settle into one big collage.
 // Her photos live in the folder images/gallery/ and are named 01_jpg.jpeg, 02_jpg.jpeg and so on
