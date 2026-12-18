@@ -209,7 +209,7 @@ const MESSAGES = [
   },
   {
     name: "Daniel",
-    text: "Happy birthday Estelle. Wishing you many more years.",
+    text: "My friend couldn't shut up of how you make him feel. Happy birthday shemeji."
   },
 
   { name: "Anne", video: "WhatsApp_Video_2026-12-17_at_03_17_26.mp4" },
