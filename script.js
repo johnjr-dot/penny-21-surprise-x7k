@@ -56,7 +56,7 @@ const FACTS = [
   { label: "Favourite colour", value: "Purple is just one of them, i've gotten a couple from you overtime, even black actually" },
   { label: "Loves", value: "Going outside whether alone or with friends, just having a good time, flowers and hanwritten letters, those are small gestures that usually go along way" },
   { label: "Can't resist", value: "Holding or playing with babies, for sure" },
-  { label: "Her song", value: "Chai Ya Saa Kumi, was actually one of her top songs on your spotify wrapped this year" },
+  { label: "Her song", value: "Chai Ya Saa Kumi, was actually one of your top songs on your spotify wrapped this year" },
   { label: "Sings", value: "Mschana ako na sauti nyororo" },
   { label: "Signature move", value: "A pout and a peace sign" },
   { label: "Best kind of date", value: "A cute, simple one, something like a picnic date, you'd love that" },
