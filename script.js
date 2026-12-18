@@ -117,7 +117,7 @@ const MESSAGES = [
   },
   {
     name: "Sween",
-    text: "Happy birthday Estelle, i'm so proud of you for this far you've come. It's not been an easy year for epecially for you but you've manages to get through and i'm so glad. I wish you all the best even as you turn and may you have many more wins.",
+    text: "Happy birthday Estelle, i'm so proud of you for this far you've come. It's not been an easy year epecially for you but you've managed to get through and i'm so glad. I want to appreciate what a strong girl you are coz you always keep on pushing no matter how hard the obstacles get. I wish you all the best even as you turn a year older and may you have many more wins.",
   },
   {
     name: "Bevin",
